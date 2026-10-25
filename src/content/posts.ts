@@ -53,26 +53,112 @@ Through this research, I explored how historical visual traditions can be adapte
 
   {
     slug: "recreating-a-meiji-era-artifact",
-    title: "Recreating a Meiji-Era Artifact",
+    title: "Bringing Peanut to Life: Returning a Meiji-Era Ceramic Figure to Its World",
     // ⚠️ Placeholder date — replace with when the Crow Museum project actually happened.
-    date: "2025-02-01",
+    date: "2026-05-01",
     excerpt:
-      "A collaboration with the Crow Museum of Asian Art, turning a small Meiji-era ceramic dog into a short animation.",
+      "Research, concept art, texturing, and lighting for a 45-second film made with the Crow Museum of Asian Art, giving a small Meiji-era ceramic puppy back its context.",
     cover: {
       src: "/media/journal/03.jpg",
       alt: "Research and concept work for the Crow Museum of Asian Art artifact project",
     },
-    body: `This was a collaborative project with the Crow Museum of Asian Art, focused on reimagining a Meiji-era Japanese artifact: a small ceramic dog associated with the Mingei tradition.
+    body: `Research, concept art, texturing, and lighting · 2026 · In collaboration with the Crow Museum of Asian Art at The University of Texas at Dallas
 
-Research was the starting point of the project. Before we began designing and building, we spent time learning about the artifact, its historical and cultural context, and the ideas connected to it. This research helped us develop the concept and visual direction with a deeper understanding, rather than simply recreating the artifact's appearance.
+In a museum, an object is usually seen alone. It sits in a case, cut off from the people who made it, the people who bought it, and the places where it was used. Peanut is a small ceramic puppy from Meiji-era Japan, a folk object of the kind later valued by Japan's mingei (folk craft) movement. In this project, a team of seven artists worked with the Crow Museum of Asian Art to digitize, reconstruct, and animate the figure in a 45-second short film. My part was the historical research behind the film's visual world: I designed the character's costumes, built the main environments as matte paintings, and developed the lighting in 2D before it moved into 3D. I also worked on texturing.
 
-From there, we translated our research into concept development, design, and production. We created a new narrative around the artifact, giving a small museum piece a chance to move and tell a story. The result was a short animation that brought the artifact into a new context and gave it a new way to experience.
+![The final film, Meet Peanut](/media/museum/18.mp4)
 
-Throughout the process, our research directly informed the visual decisions we made, from design and textures to lighting, color, and the overall atmosphere of the piece. For me, this connection between research and making was one of the most interesting parts of the project: seeing how historical research could lead to a visual idea and eventually become a moving image.
+The question behind my part of the work was this:
 
-We presented the project as a group presentation at the Crow Museum of Asian Art, where we shared our research, the development of the concept, and the process of transforming a museum artifact into a contemporary visual narrative.
+> Can historical research help an animated film give a museum object back its context, so that viewers understand not only what the object looks like, but how it lived in its own time?
 
-This project was a valuable experience for me because it allowed me to explore something I have become increasingly interested in using research and historical sources as a starting point for contemporary visual storytelling.`,
+## The object and the problem
+
+Peanut is easy to love and hard to read. On its own, it tells a viewer very little about who made it, who owned it, or what it meant to them. Even its label needs care. The mingei movement was named in the 1920s, after the Meiji period had ended, so calling a Meiji object "mingei" already involves a later way of looking at it. From the start, the project asked us to think about the difference between the object itself and the ideas that have gathered around it.
+
+Our task was not only to make Peanut move. It was to build a believable world around it, in which the object's history could be seen.
+
+![Peanut, the Meiji-era ceramic puppy, at the Crow Museum](/media/museum/01.jpg)
+
+## Three kinds of evidence
+
+My research drew on three kinds of evidence, and each one shaped the film in a different way.
+
+**The object.** As a team, we photographed Peanut from every angle and used photogrammetry to turn those photographs into an accurate 3D model. This was close looking in a very literal sense. Every surface, curve, and painted mark had to be recorded before it could be reconstructed. The process also produced a digital record of the artifact, which has value beyond the film itself.
+
+![Photogrammetry model of Peanut](/media/museum/02.jpg)
+
+![Photogrammetry model of Peanut, bounding box view](/media/museum/04.jpg)
+
+![Photogrammetry model of Peanut, side view](/media/museum/03.jpg)
+
+![Photogrammetry model of Peanut, underside and base](/media/museum/05.jpg)
+
+![Photogrammetry model of Peanut, close view of the base](/media/museum/20.jpg)
+
+**Period images.** To design the human character and the spaces of the film, I gathered visual references from the Meiji period. Written and photographic sources on everyday dress and ordinary spaces were limited, so I relied mostly on Meiji-era paintings. I studied clothing, interiors, and street life in these images and used them to design the character's costumes and to build the artist's workshop and the market as matte paintings. I also designed a decorative motif based on the spider chrysanthemum, which appears on the walls and partitions of the set and on Peanut itself, so that the object and its world share one visual language.
+
+![Costume designs for the human character, with Meiji-era references](/media/museum/07.jpg)
+
+![Layout of the store, the yard by the store, and the street in front of it](/media/museum/06.jpg)
+
+![Sketch of the artist's workshop](/media/museum/09.jpg)
+
+![Sketch of the courtyard](/media/museum/12.jpg)
+
+![Garden matte painting, from sketch to color](/media/museum/08.jpg)
+
+![Garden and stream matte painting, from sketch to color](/media/museum/10.jpg)
+
+**Curatorial knowledge.** The museum reviewed our work at every stage. Their comments acted as a second layer of research: they tested our visual choices against expert knowledge of the period.
+
+## When research changes the image
+
+The most useful moments in the project came when the evidence showed us that a choice was wrong.
+
+Early on, we placed a folding screen in the outdoor market. It suited the period visually, but not the way the space was used. The museum pointed out that screens belonged to interiors and homes, and that an open market would have used fabric partitions. An element can look right for a period and still be wrong for a particular place, and only the evidence can tell the difference.
+
+In the same way, we enlarged a stone lantern to match Meiji-era proportions. We also changed the market's lighting from a foggy, dramatic early morning to warm, ordinary daylight, so that it read as an everyday public place.
+
+![The enlarged stone lantern outside the workshop](/media/museum/16.jpg)
+
+The most important change was about meaning. The museum wanted the film to show that Peanut was an everyday object, made for ordinary people and not only for the elite. To make that idea visible, we added a market scene in which Peanut sits among many other ceramic animals for sale. A single shot of a market stall said more about the object's place in society than any close-up could.
+
+![Peanut among many other ceramic animals at the market stall](/media/museum/15.jpg)
+
+These changes taught me that representing a historical period is not a matter of adding more period detail. It depends on choosing the right details, the ones that carry meaning about how people lived and used things.
+
+## Lighting as a research tool
+
+I developed the film's lighting in 2D before it moved into 3D. In Photoshop, I could test mood, color, and time of day much faster than in Unreal Engine, and compare several versions of each shot side by side. These studies became the shared reference for the 3D lighting stage. They also worked as a way of asking questions: what time of day is this scene, what kind of place is this, and how should a viewer feel in it? In a historical film, light is part of the argument about the world being shown.
+
+![Lighting study for the market stall](/media/museum/13.jpg)
+
+![A second lighting study for the market stall](/media/museum/14.jpg)
+
+![Lit render of Peanut on a pedestal](/media/museum/17.mp4)
+
+## Working process
+
+After the photography and digitization stage, we divided the production into clear roles and worked in short sprints using Scrum, with tasks tracked on a shared Miro board and regular online meetings. At the end of each sprint, the museum reviewed our progress as our client. This rhythm of making, review, and revision kept the research connected to the production from beginning to end. It also gave me experience in carrying historical research through a full professional pipeline, from documentation to final film.
+
+## Outcome
+
+We presented the film, the digitized artifact, and our research process at the Crow Museum of Asian Art. The museum responded with real enthusiasm, and the film has since been submitted to the Asian Film Festival.
+
+![The team at the Crow Museum presentation](/media/museum/19.jpg)
+
+## What this project taught me
+
+Working on Peanut changed how I think about museum objects and moving images. An object's meaning lives not only in its form, but in its use, its makers and owners, and the spaces it moved through. A museum case cannot show those things. Animation can, but only if every visual choice is grounded in evidence. In this project, research decided what the film could honestly say about the object.
+
+This is the question I keep returning to in my work: how historical images and objects carry cultural memory, and how contemporary media such as animation and digital reconstruction can make that memory visible again without losing what makes it historical.
+
+## Selected sources
+
+- Brandt, Kim. *Kingdom of Beauty: Mingei and the Politics of Folk Art in Imperial Japan.* Duke University Press, 2007.
+- Kikuchi, Yuko. *Japanese Modernisation and Mingei Theory: Cultural Nationalism and Oriental Orientalism.* RoutledgeCurzon, 2004.
+- Yanagi, Sōetsu. *The Unknown Craftsman: A Japanese Insight into Beauty.* Adapted by Bernard Leach, Kodansha International, 1972.`,
   },
 
   {
@@ -127,6 +213,87 @@ Finally, based on what I learned through this research and the visual analysis I
 ![](/media/thesis/12.jpg)
 
 ![](/media/thesis/13.jpg)`,
+  },
+
+  {
+    slug: "the-bird-of-fortune",
+    title: "The Bird of Fortune: Illustrating a Folktale in the Visual Language of Varqa and Gulshah",
+    // ⚠️ Placeholder date — replace with when this project actually happened (2024, before the MFA).
+    date: "2024-08-01",
+    excerpt:
+      "A study of one of the oldest surviving illustrated Persian manuscripts, and ten paintings on cotton that use its visual language to tell an Iranian folktale.",
+    cover: {
+      src: "/media/varqa-and-gulshah/poster-cover.jpg",
+      alt: "A painting from the Varqa and Gulshah manuscript showing two riders in combat",
+    },
+    body: `Research and illustration project
+
+In 2024, before starting my MFA in Animation at UT Dallas, I studied the paintings of Varqa and Gulshah, one of the oldest surviving illustrated Persian manuscripts, and used their visual language to illustrate an Iranian folktale, The Bird of Fortune (Morgh-e Sa'adat). The result was a series of ten paintings on cotton fabric.
+
+My question was simple: can the visual language of a thirteenth-century manuscript be used to tell a different story?
+
+![The painting series, The Bird of Fortune](/media/varqa-and-gulshah/01.jpg)
+
+## The manuscript
+
+Varqa and Gulshah is a Persian love story in verse by the poet ʿAyyuqi, probably written in the early eleventh century. The poem survives in a single illustrated copy, now in the Topkapı Palace Museum Library in Istanbul (H.841). It was made in the thirteenth century, probably in Anatolia under the Seljuks of Rum, although some scholars connect it with northwestern Iran. It contains 71 paintings, and one of them carries the signature of the painter, ʿAbd al-Muʾmin ibn Muhammad al-Khuyi. His name ties him to the city of Khoy in northwestern Iran. Very few illustrated Persian manuscripts have survived from this early period, which makes this one especially valuable.
+
+## Why this manuscript
+
+Most of what people know as Persian miniature painting comes from the later Timurid and Safavid courts, with their detailed landscapes and crowded scenes. The paintings in Varqa and Gulshah are much plainer. Coming from graphic design and illustration, I was drawn to that plainness: clear silhouettes, readable gestures, a few flat colors, and pictures meant to be read one after another. These are still the basic tools of visual storytelling, and I wanted to understand them from the inside rather than admire them from a distance.
+
+## What I found
+
+In studying the paintings, I focused on three things.
+
+**Shape language.** The figures are built from a few bold forms. Faces are round and full, bodies are compact, and gestures are large and easy to read. Horses, trees, and plants turn into flat, decorative shapes.
+
+**Color.** The painter works with a small set of saturated colors laid down in flat areas, and some scenes are set against a gold background. Color is not used to model form or create depth. Its job is to separate the figures from the ground and to set the mood of each scene.
+
+**Composition.** Nearly all the paintings sit in wide horizontal bands between lines of text. The figures stand side by side, as if on a narrow stage, and each picture shows one moment of action. Read in order, the paintings move the story forward much like the panels of a storyboard.
+
+Taken together, these choices point in one direction. The painter gives up realism and depth in exchange for clarity. Each image is meant to be understood quickly, next to the verses it illustrates, as one step in a longer sequence. The more I looked, the less I saw the paintings as a "style" and the more I saw them as a set of rules for telling a story in pictures.
+
+## Illustrating The Bird of Fortune
+
+For the practical part of the project, I chose The Bird of Fortune, an Iranian folktale I grew up hearing. It is a story of journeys, separation, and reunion, with many moments that can each be shown in one clear image.
+
+I made ten illustrations of the story. I used the shape language of Varqa and Gulshah for the figures and settings and built my palette from the colors of the manuscript. My aim was not to copy the old paintings. I wanted to use their visual language to tell a new story.
+
+![The Bird of Fortune, painting detail](/media/varqa-and-gulshah/02.jpg)
+
+![The Bird of Fortune, painting detail](/media/varqa-and-gulshah/03.jpg)
+
+![The Bird of Fortune, birds and a pomegranate tree](/media/varqa-and-gulshah/04.jpg)
+
+![The Bird of Fortune, painting detail](/media/varqa-and-gulshah/05.jpg)
+
+![The Bird of Fortune, painting detail](/media/varqa-and-gulshah/06.jpg)
+
+![The Bird of Fortune, a seated figure in an arch](/media/varqa-and-gulshah/07.jpg)
+
+![The Bird of Fortune, painting detail](/media/varqa-and-gulshah/08.jpg)
+
+## Painting on fabric
+
+I painted the series on cotton instead of paper, and this added a second question to the project, this time about materials. Persian manuscript painters did not paint on raw paper. They first coated the sheet with a starch-based size and burnished it smoothly, so that the pigments would stay on the surface and keep their brightness. Raw cloth has the opposite problem. It soaks up paint, which dulls the color and softens the line.
+
+Following the same principle the old painters used, I tested several mixtures and developed my own ground, which I applied to the fabric before painting. It cut down the absorption enough for the colors to stay strong and the lines to stay sharp. Here I relied on my years as a mural painter, where preparing the surface has always been part of making the image. The cloth also gave the paintings a texture and warmth that paper could not.
+
+## What I learned
+
+This project taught me that historical visual language can be studied closely enough to be used again. Every historical tradition has its own graphic character. When that character fits a story, it can carry new narratives, including contemporary ones. I still work this way. I start with historical images and stories, study how they work, and bring what I learn into new work. Many Iranian folktales like this one were passed down by word of mouth, and illustrating them is one way I try to keep them alive.
+
+## The story in brief
+
+A poor thorn-gatherer finds a beautiful bird that lays golden eggs. A goldsmith recognizes it as the Bird of Fortune: whoever eats its head will become a king, and whoever eats its heart and liver will find gold under his pillow every night. He talks the man's wife into cooking the bird for him, but the man's two young sons, Sa'd and Sa'id, eat those parts first and run away to save their lives. At a crossroads they are forced to part. Sa'd becomes king of a distant city when a royal falcon lands on his head. Sa'id loses his gift to a clever princess, wins it back with the help of King Solomon's magic carpet and a tree with healing leaves, and in the end finds his father and his brother again.
+
+## Selected sources
+
+- Khaleghi-Motlagh, Djalal. "ʿAyyūqī." *Encyclopaedia Iranica*, vol. 3, fasc. 2, 1987, pp. 167–68.
+- Melikian-Chirvani, Assadullah Souren. "Le roman de Varqe et Golšâh: Essai sur les rapports de l'esthétique littéraire et de l'esthétique plastique dans l'Iran pré-mongol." *Arts Asiatiques*, vol. 22, 1970, pp. 1–262.
+- Porter, Yves. *Painters, Paintings and Books: An Essay on Indo-Persian Technical Literature, 12–19th Centuries.* Translated by S. Butani, Manohar, 1994.
+- *Varqa and Gulshah.* Illustrated manuscript, Topkapı Palace Museum Library, Istanbul, H.841.`,
   },
 
   {
