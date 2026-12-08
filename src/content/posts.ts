@@ -22,6 +22,9 @@ import type { Post } from "./types";
  *
  *     ![description of the clip](/media/thesis/faroud.mp4)
  *
+ *  Put two or more picture lines together, with no blank line between them,
+ *  and they sit side by side in one row.
+ *
  *  Inside a paragraph: **bold**, *italic*, [link text](https://example.com).
  *  That's the whole list.
  */
@@ -41,12 +44,33 @@ export const posts: Post[] = [
 
 As part of my MFA thesis, I am building a 3D coffeehouse. I based my sketches for the space on old Iranian coffeehouse paintings, so that the room could stay as close as possible to the coffeehouses they show. Inside, a naqqal stands in front of a large painting and tells its story. I am now working on the VR part of the project, where the viewer can walk into this space.
 
+![My design for the coffeehouse, based on old Iranian coffeehouse paintings](/media/coffeehouse/01.jpg)
+
+![Character studies for Rostam and other heroes of the Shahnameh](/media/coffeehouse/02.jpg)
+
+![Studies for the divs of the Shahnameh](/media/coffeehouse/03.jpg)
+
+![Prop studies for the naqqal's lectern, an oil lamp, and a backgammon board, with reference images](/media/coffeehouse/04.jpg)
+
+![Prop studies for a water pipe and the coffeehouse fountain, with reference images](/media/coffeehouse/05.jpg)
+
+![3D models of objects in the coffeehouse](/media/coffeehouse/06.jpg)
+
+![Textures for the walls, ceiling, and floor of the coffeehouse](/media/coffeehouse/07.jpg)
+
 At the same time, I have been testing AR. I designed characters from the Shahnameh, the Persian Book of Kings, because its stories were among the ones most often told in coffeehouses. I worked on characters such as Rostam, the White Div, and the Akvan Div, and tried them in AR as sample characters:
 
 - **AR portal:** a stained-glass door opens on an ordinary wall and leads into the coffeehouse room.
 - **Rostam and the Div:** a WebAR animation that plays when the phone scans the QR code.
 - **Rostam walking:** an AR test that uses photo recognition to bring the character to life from the printed image.
 - **Face filters:** filters based on the Div and Rostam. Scan the QR code to try them.
+
+![Rostam as a 3D character](/media/coffeehouse/rostam.mp4)
+![The Div as a 3D character](/media/coffeehouse/div.mp4)
+
+![Textures for face filters inspired by Shahnameh characters and the stories in coffeehouse paintings](/media/coffeehouse/08.jpg)
+
+![Face filters based on the Div and Rostam. Scan the QR code to try them](/media/coffeehouse/09.jpg)
 
 The portal is the experiment I find most exciting. As someone living today, I can never sit in one of these coffeehouses. The portal lets me look inside, see the architecture and the space, and feel a little of what it was like to be there.`,
   },

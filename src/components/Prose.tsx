@@ -28,6 +28,30 @@ function renderBlocks(text: string): ReactNode[] {
     if (block.startsWith("## ")) return <h2 key={key}>{inline(block.slice(3))}</h2>;
     if (block.startsWith("### ")) return <h3 key={key}>{inline(block.slice(4))}</h3>;
 
+    // Several picture lines with no blank line between them sit side by side.
+    if (lines.length > 1 && lines.every((l) => IMAGE_LINE.test(l))) {
+      return (
+        <div key={key} className="prose-row" style={{ gridTemplateColumns: `repeat(${lines.length}, minmax(0, 1fr))` }}>
+          {lines.map((l, j) => {
+            const [, alt, src] = l.match(IMAGE_LINE)!;
+            const isVideo = /\.(mp4|webm)$/i.test(src);
+            return (
+              <figure key={j}>
+                <Media
+                  media={{ src, alt, poster: isVideo ? posterFor(src) : undefined }}
+                  sizes={`(max-width: 900px) ${Math.round(100 / lines.length)}vw, ${Math.round(820 / lines.length)}px`}
+                  fit="cover"
+                  autoPlay={isVideo}
+                  controls={isVideo}
+                />
+                {alt && <figcaption>{alt}</figcaption>}
+              </figure>
+            );
+          })}
+        </div>
+      );
+    }
+
     const image = block.match(IMAGE_LINE);
     if (image) {
       const src = image[2];
