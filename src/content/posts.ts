@@ -28,6 +28,23 @@ import type { Post } from "./types";
 
 export const posts: Post[] = [
   {
+    slug: "walking-into-the-coffeehouse",
+    title: "Walking into the Coffeehouse: From Painting to VR and AR",
+    date: "2026-12-08",
+    excerpt:
+      "Notes and early tests from building a virtual Persian coffeehouse for my MFA thesis.",
+    cover: {
+      src: "/media/coffeehouse/cover.jpg",
+      alt: "A painting of a crowded Persian coffeehouse, with people drinking tea, smoking water pipes, and listening under a vaulted brick ceiling",
+    },
+    body: `Iranian coffeehouse paintings were never meant to be seen alone. A large painted canvas hung on the wall, a storyteller (naqqal) stood in front of it and pointed to the scenes with a cane, and people listened over their tea. Today these coffeehouses and performances are rare, and I have never seen one live. In my MFA thesis, I ask how a painted story could surround its audience, using Oliver Grau's idea of immersion. I do not claim that coffeehouse painting was virtual reality. I use VR as a way to rebuild the space, so it can be experienced again.
+
+In this post, I share some of the objects I have designed for the project, along with a few of my AR experiments. At the center of the room is a coffeehouse painting, with a naqqal telling its story in front of it. I am still working on this painting, and at the same time I am preparing the 3D space of the coffeehouse around it. Each object, from the lamps to the tiles, is a small decision about how the room should feel, and these tests help me see how the painting, the storyteller, and the space can work together to draw a viewer into the story.
+
+Tools: Unity, Blender, Mixamo, Web-AR.Studio`,
+  },
+
+  {
     slug: "raw-2025-shahnameh-ye-saba",
     title: "Visual Characteristics and Cultural Reflections in the Illustrations of Shahnameh-ye Saba",
     // ⚠️ Placeholder date — replace with when you actually presented at RAW 2025.
