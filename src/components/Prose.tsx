@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 
 import { Media } from "@/components/Media";
-import { posterFor } from "@/lib/media";
+import { mediaInfo, posterFor } from "@/lib/media";
 
 /**
  * Renders the small set of formatting marks documented in `posts.ts`.
@@ -56,8 +56,11 @@ function renderBlocks(text: string): ReactNode[] {
     if (image) {
       const src = image[2];
       const isVideo = /\.(mp4|webm)$/i.test(src);
+      // A tall (portrait) picture or clip is narrowed and centred so it fits on screen.
+      const { aspect } = mediaInfo({ src, alt: image[1], poster: isVideo ? posterFor(src) : undefined });
+      const tall = aspect < 1 ? { maxWidth: `min(100%, calc(80vh * ${aspect}))`, marginInline: "auto" } : undefined;
       return (
-        <figure key={key}>
+        <figure key={key} style={tall}>
           <Media
             media={{ src, alt: image[1], poster: isVideo ? posterFor(src) : undefined }}
             sizes="(max-width: 900px) 100vw, 820px"
