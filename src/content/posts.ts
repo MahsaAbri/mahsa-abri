@@ -47,11 +47,9 @@ As part of my MFA thesis, I am building a 3D coffeehouse. I based my sketches fo
 ![My design for the coffeehouse, based on old Iranian coffeehouse paintings](/media/coffeehouse/01.jpg)
 
 ![Character studies for Rostam and other heroes of the Shahnameh](/media/coffeehouse/02.jpg)
-
 ![Studies for the divs of the Shahnameh](/media/coffeehouse/03.jpg)
 
 ![Prop studies for the naqqal's lectern, an oil lamp, and a backgammon board, with reference images](/media/coffeehouse/04.jpg)
-
 ![Prop studies for a water pipe and the coffeehouse fountain, with reference images](/media/coffeehouse/05.jpg)
 
 ![3D models of objects in the coffeehouse](/media/coffeehouse/06.jpg)
@@ -66,6 +64,7 @@ At the same time, I have been testing AR. I designed characters from the Shahnam
 - **Face filters:** filters based on the Div and Rostam. Scan the QR code to try them.
 
 ![AR portal, built in Unity](/media/coffeehouse/ar-portal.mp4)
+
 ![Rostam walking on the printed image](/media/coffeehouse/ar-rostam-walking.mp4)
 ![Rostam and the Div appearing on the QR code](/media/coffeehouse/ar-rostam-div.mp4)
 
