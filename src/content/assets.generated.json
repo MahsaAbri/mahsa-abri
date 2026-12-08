@@ -459,6 +459,30 @@
       "width": 750,
       "height": 1030,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUG/8QAJhAAAgEDAgQHAAAAAAAAAAAAAQIDAAQREkEFEzFhISMyUXGBsf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAaEQADAQADAAAAAAAAAAAAAAAAAQIRAyEx/9oADAMBAAIRAxEAPwDl4LeSd9Ealm7VpXXC/IHIjYuOo+qjwsaI5JAMsSsYHcmtW5blIHXWwUjVq6dcZo6vHg0cac6zliuDiirV7GI7yZBsxopF2tCax4T4dOVmSPw0uwJ+dqvveiSOcai3LGTk75rItJ2t5DIiqXUZUsM4PvTLGZhcMrAMswIcHff9o6lN6LFNLBc0xllaRvUxyaKRmikB9P/Z"
+    },
+    {
+      "src": "/media/coffeehouse/ar-portal.mp4",
+      "kind": "video",
+      "poster": "/media/coffeehouse/ar-portal-poster.jpg",
+      "width": 576,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAsABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAkEAACAgEEAQQDAAAAAAAAAAABAgADEQQSITFRE2FxoQUiQf/EABgBAAMBAQAAAAAAAAAAAAAAAAECAwAE/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECESESQf/aAAwDAQACEQMRAD8ApqWSisvYcAfcwvqLSu8aV/T8kydtturqXDb9mScjBxxzFSyyz9a33MzAjgjn2kbXpenlFlsRxnO3yD2ITPqa7ab3S1TuB5PmETp+DqK9BrwoIqTaGUoRnoGJp7hStTqqm9Gyx24yMcRXWwgGsfRMG3heiD7gwwqjTi7xjW6xtZa1zDBJ6z1CTrVsHcADn+CEm8ZRLDrG0Y44mfVWH0mI5I5HzIpYxUE+IljEgyxzg2pWxiVtevHBVk6hOb+UULqtw4LqGPzCNygdM//Z"
+    },
+    {
+      "src": "/media/coffeehouse/ar-rostam-walking.mp4",
+      "kind": "video",
+      "poster": "/media/coffeehouse/ar-rostam-walking-poster.jpg",
+      "width": 590,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAsABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQCBQYBA//EACsQAAIBAwIEBQQDAAAAAAAAAAECAwAEEQUhEhQxkVFTVGFxExUikjST8P/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAgP/xAAYEQEAAwEAAAAAAAAAAAAAAAAAARESIf/aAAwDAQACEQMRAD8AauNXubuCSGUKFkxkoWU9waWtJDZziaIyF1zjjmdh2zUriymtU4pTGB02avKI81IqW5V24cY4hua5XLpULVtcukCiN4WyoJ/Btj4daKT+23nlD9hRVcioGp4uUlul4pIEj6HbDf4iltG0vEjKyskqMrlid1Hh808+pWMqCN4ZVQNxFVwAT74O9EGo2yahNN9VxHKASCDsR7UtXxdUUoNUsiP5C9jRSyzvK3Hp5v6zUuTlxtFNnHlnr2rdsobGc7HOxxXAo9+5pyNMJytx6eb9DRW9A+aKsrT/2Q=="
+    },
+    {
+      "src": "/media/coffeehouse/ar-rostam-div.mp4",
+      "kind": "video",
+      "poster": "/media/coffeehouse/ar-rostam-div-poster.jpg",
+      "width": 590,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAsABQDASIAAhEBAxEB/8QAGwAAAgMAAwAAAAAAAAAAAAAAAAIEBQcBAwb/xAAqEAACAQMDAgMJAAAAAAAAAAABAgMABBEFEiExUUGBkQYTFCJCcZLB0f/EABcBAAMBAAAAAAAAAAAAAAAAAAABAwL/xAAaEQACAwEBAAAAAAAAAAAAAAAAEgECEWFR/9oADAMBAAIRAxEAPwDmfXr28t3hlSPbJjJQsp8iDxUe0u5bOcTxK5dQcb5pGHoTVtp+mxSxkyR4IJHiKkvpEGOEP5GtNUmt/SJce0V/be6ASI74w/KNxnzopZtLjL8hjgYGWPFFJqjyxY6mSdMkOW+noTnrVHDK7zRxyyEgsCNhPX79qsp7xBDsuWgET8Ycnn0rqe70VMODECpBB560orOGmjR57e6Ez4kDKSdu5jkDtRTPeK5DKwKsMg96KmpVzzrPfyACS1lcDpugJ/VNJBLt+W2kJ25x8KevbpWhsobGSeDkYOKAo7n1NWYipmxOpeFvcADtCf5RWljzoobgL0//2Q=="
     }
   ]
 }

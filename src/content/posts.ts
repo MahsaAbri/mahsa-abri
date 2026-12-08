@@ -65,6 +65,10 @@ At the same time, I have been testing AR. I designed characters from the Shahnam
 - **Rostam walking:** an AR test that uses photo recognition to bring the character to life from the printed image.
 - **Face filters:** filters based on the Div and Rostam. Scan the QR code to try them.
 
+![AR portal, built in Unity](/media/coffeehouse/ar-portal.mp4)
+![Rostam walking on the printed image](/media/coffeehouse/ar-rostam-walking.mp4)
+![Rostam and the Div appearing on the QR code](/media/coffeehouse/ar-rostam-div.mp4)
+
 ![Rostam as a 3D character](/media/coffeehouse/rostam.mp4)
 ![The Div as a 3D character](/media/coffeehouse/div.mp4)
 
