@@ -32,16 +32,23 @@ export const posts: Post[] = [
     title: "Walking into the Coffeehouse: From Painting to VR and AR",
     date: "2026-12-08",
     excerpt:
-      "Notes and early tests from building a virtual Persian coffeehouse for my MFA thesis.",
+      "Building a Persian coffeehouse in VR, and testing Shahnameh characters in AR.",
     cover: {
       src: "/media/coffeehouse/cover.jpg",
       alt: "A painting of a crowded Persian coffeehouse, with people drinking tea, smoking water pipes, and listening under a vaulted brick ceiling",
     },
-    body: `Iranian coffeehouse paintings were never meant to be seen alone. A large painted canvas hung on the wall, a storyteller (naqqal) stood in front of it and pointed to the scenes with a cane, and people listened over their tea. Today these coffeehouses and performances are rare, and I have never seen one live. In my MFA thesis, I ask how a painted story could surround its audience, using Oliver Grau's idea of immersion. I do not claim that coffeehouse painting was virtual reality. I use VR as a way to rebuild the space, so it can be experienced again.
+    body: `Iranian coffeehouse paintings were never meant to be seen alone. A large painted canvas hung on the wall, a storyteller (naqqal) stood in front of it and pointed to the scenes with a cane, and people listened over their tea. Today these coffeehouses are rare, and I have never seen a performance live. So I started building one.
 
-In this post, I share some of the objects I have designed for the project, along with a few of my AR experiments. At the center of the room is a coffeehouse painting, with a naqqal telling its story in front of it. I am still working on this painting, and at the same time I am preparing the 3D space of the coffeehouse around it. Each object, from the lamps to the tiles, is a small decision about how the room should feel, and these tests help me see how the painting, the storyteller, and the space can work together to draw a viewer into the story.
+As part of my MFA thesis, I am building a 3D coffeehouse. I based my sketches for the space on old Iranian coffeehouse paintings, so that the room could stay as close as possible to the coffeehouses they show. Inside, a naqqal stands in front of a large painting and tells its story. I am now working on the VR part of the project, where the viewer can walk into this space.
 
-Tools: Unity, Blender, Mixamo, Web-AR.Studio`,
+At the same time, I have been testing AR. I designed characters from the Shahnameh, the Persian Book of Kings, because its stories were among the ones most often told in coffeehouses. I worked on characters such as Rostam, the White Div, and the Akvan Div, and tried them in AR as sample characters:
+
+- **AR portal:** a stained-glass door opens on an ordinary wall and leads into the coffeehouse room.
+- **Rostam and the Div:** a WebAR animation that plays when the phone scans the QR code.
+- **Rostam walking:** an AR test that uses photo recognition to bring the character to life from the printed image.
+- **Face filters:** filters based on the Div and Rostam. Scan the QR code to try them.
+
+The portal is the experiment I find most exciting. As someone living today, I can never sit in one of these coffeehouses. The portal lets me look inside, see the architecture and the space, and feel a little of what it was like to be there.`,
   },
 
   {
