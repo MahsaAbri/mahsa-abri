@@ -16,7 +16,7 @@ export const site = {
   /** Used for the browser tab and for link previews when the site is shared. */
   tagline: "Concept art, illustration and visual development.",
 
-  email: "Zeinab.Abri@UTDallas.edu",
+  email: "mahsacloud@gmail.com",
   /** Leave as "" to hide it. */
   location: "",
 
