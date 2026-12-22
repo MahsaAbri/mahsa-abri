@@ -86,9 +86,12 @@ export function ProjectSets({ sets, open }: { sets: WorkSet[]; open: (index: num
   return (
     <div className="px-5 pb-8 sm:px-8 lg:px-10">
       {sets.map((set, s) => (
-        <section key={s} className="mx-auto max-w-[110rem] py-14 lg:py-20">
+        <section
+          key={s}
+          className="mx-auto my-10 max-w-[110rem] rounded-sm bg-[#2a251f]/[0.04] px-5 py-12 sm:px-8 lg:my-14 lg:px-12 lg:py-16"
+        >
           {(set.title || set.text) && (
-            <div className="mx-auto mb-14 max-w-[44rem] lg:mb-20">
+            <div className="mb-12 max-w-[44rem] lg:mb-16">
               {set.title && (
                 <h2 className="text-[clamp(1.8rem,3.6vw,3rem)] font-semibold leading-none tracking-[-0.04em] text-[#2a251f]">
                   {set.title}
@@ -101,8 +104,8 @@ export function ProjectSets({ sets, open }: { sets: WorkSet[]; open: (index: num
           )}
 
           {set.chapters.map((chapter, c) => (
-            <div key={c} className="mb-20 last:mb-0 lg:mb-28">
-              <div className="mb-8 border-t border-[#2a251f]/12 pt-6 lg:mb-10">
+            <div key={c} className="mb-14 last:mb-0 lg:mb-20">
+              <div className="mb-6 lg:mb-8">
                 <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-[#b4472e]">
                   {String(c + 1).padStart(2, "0")}
                 </span>
