@@ -17,6 +17,8 @@ export const site = {
   tagline: "Concept art, illustration and visual development.",
 
   email: "mahsacloud@gmail.com",
+  /** More addresses, shown smaller under the main one. Leave as [] to hide. */
+  otherEmails: ["Zeinab.Abri@UTDallas.edu"],
   /** Leave as "" to hide it. */
   location: "",
 

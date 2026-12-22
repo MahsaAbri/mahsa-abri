@@ -19,6 +19,15 @@ export default function ReelWarmContactPage() {
           {site.email}
           <span className="mt-3 block h-px w-full origin-left scale-x-0 bg-[#b4472e] transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-x-100" />
         </a>
+        {site.otherEmails.map((email) => (
+          <a
+            key={email}
+            href={`mailto:${email}`}
+            className="mt-4 block w-fit text-[clamp(1.1rem,2vw,1.5rem)] font-medium tracking-[-0.02em] text-[#57503f] transition-colors hover:text-[#b4472e]"
+          >
+            {email}
+          </a>
+        ))}
         <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-[#57503f]">
           {site.contact.intro}
         </p>
