@@ -106,10 +106,7 @@ export function ProjectSets({ sets, open }: { sets: WorkSet[]; open: (index: num
           {set.chapters.map((chapter, c) => (
             <div key={c} className="mb-14 last:mb-0 lg:mb-20">
               <div className="mb-6 lg:mb-8">
-                <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-[#b4472e]">
-                  {String(c + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-2 text-[clamp(1.4rem,2.4vw,2rem)] font-semibold leading-tight tracking-[-0.03em] text-[#2a251f]">
+                <h3 className="text-[clamp(1.4rem,2.4vw,2rem)] font-semibold leading-tight tracking-[-0.03em] text-[#2a251f]">
                   {chapter.heading}
                 </h3>
                 {chapter.text && (
