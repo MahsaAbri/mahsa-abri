@@ -4,9 +4,10 @@ import Link from "next/link";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
+import { useLightbox } from "@/components/Lightbox";
 import { Media } from "@/components/Media";
 import { site } from "@/content/site";
-import type { Work } from "@/content/types";
+import type { Media as MediaType, Work } from "@/content/types";
 import { mediaInfo } from "@/lib/media";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 
@@ -25,22 +26,37 @@ import { useMediaQuery } from "@/lib/useMediaQuery";
  */
 export function HorizontalGallery({ projects }: { projects: Work[] }) {
   const isWide = useMediaQuery("(min-width: 1024px)");
-  return isWide ? <Reel projects={projects} /> : <Stack projects={projects} />;
+
+  // The showreel is the first clip of the Animation project. It comes first on
+  // the landing page and opens full screen, with sound, when clicked.
+  const first = projects.find((p) => p.slug === "animation")?.images[0];
+  const reel = first?.kind === "video" ? first : undefined;
+  const { open, lightbox } = useLightbox(reel ? [reel] : []);
+  const openReel = () => open(0);
+
+  return (
+    <>
+      {isWide ? (
+        <Reel projects={projects} reel={reel} openReel={openReel} />
+      ) : (
+        <Stack projects={projects} reel={reel} openReel={openReel} />
+      )}
+      {lightbox}
+    </>
+  );
 }
+
+type ReelProps = { projects: Work[]; reel?: MediaType; openReel: () => void };
 
 /** Frame height, in viewport units. Width follows from each picture's shape. */
 const FRAME_VH = 60;
 
-/**
- * What's shown in a project's frame. Animation's poster is just a still, so
- * its own first clip plays instead — every other project shows its poster.
- */
+/** What's shown in a project's frame: its poster. (The reel has its own frame.) */
 function tileMedia(project: Work) {
-  const first = project.images[0];
-  return project.slug === "animation" && first?.kind === "video" ? first : project.poster;
+  return project.poster;
 }
 
-function Reel({ projects }: { projects: Work[] }) {
+function Reel({ projects, reel, openReel }: ReelProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const [distance, setDistance] = useState(0);
@@ -71,7 +87,7 @@ function Reel({ projects }: { projects: Work[] }) {
   const progressWidth = useTransform(progress, (v) => `${Math.min(100, Math.max(0, v * 100))}%`);
 
   return (
-    <section ref={sectionRef} style={{ height: `${projects.length * 78 + 100}vh` }}>
+    <section ref={sectionRef} style={{ height: `${(projects.length + (reel ? 1 : 0)) * 78 + 100}vh` }}>
       <div className="sticky top-0 flex h-screen items-center overflow-hidden">
         <motion.div
           ref={trackRef}
@@ -79,6 +95,29 @@ function Reel({ projects }: { projects: Work[] }) {
           className="flex items-center gap-[5vw] pl-[8vw] pr-[14vw]"
         >
           <TitleCard />
+
+          {reel && (
+            <button
+              onClick={openReel}
+              aria-label="Play the showreel"
+              className="group block shrink-0 cursor-pointer text-left"
+              style={{ width: `${FRAME_VH * mediaInfo(reel).aspect}vh` }}
+            >
+              <div className="relative overflow-hidden bg-[#2a251f]/[0.05]" style={{ height: `${FRAME_VH}vh` }}>
+                <Media
+                  media={reel}
+                  fill
+                  sizes="60vw"
+                  priority
+                  autoPlayInView
+                  className="transition-transform duration-[1400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.06]"
+                />
+              </div>
+              <h2 className="mt-5 text-[clamp(1.1rem,1.6vw,1.5rem)] font-medium leading-tight tracking-[-0.02em] text-[#2a251f]">
+                Reel
+              </h2>
+            </button>
+          )}
 
           {/*
             The title sits under the frame, never on it — the artwork is shown
@@ -164,7 +203,7 @@ function EndCard() {
 }
 
 /** The phone and tablet version: a straightforward vertical run of frames. */
-function Stack({ projects }: { projects: Work[] }) {
+function Stack({ projects, reel, openReel }: ReelProps) {
   return (
     <div className="px-5 pb-24 pt-28 sm:px-8">
       <h1 className="text-[clamp(2.4rem,10vw,4rem)] font-semibold leading-[0.98] tracking-[-0.04em] text-[#2a251f]">
@@ -175,6 +214,14 @@ function Stack({ projects }: { projects: Work[] }) {
       </p>
 
       <div className="mt-14 space-y-12">
+        {reel && (
+          <button onClick={openReel} aria-label="Play the showreel" className="block w-full text-left">
+            <div className="overflow-hidden">
+              <Media media={reel} sizes="100vw" priority autoPlayInView className="w-full" />
+            </div>
+            <h2 className="mt-4 text-2xl font-medium tracking-[-0.02em] text-[#2a251f]">Reel</h2>
+          </button>
+        )}
         {projects.map((project, i) => (
           <motion.div
             key={project.slug}
