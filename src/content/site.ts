@@ -37,17 +37,13 @@ export const site = {
      * Blank lines separate paragraphs. The same formatting as `posts.ts` works
      * here too (## headings, > quotes, - lists, **bold**, links).
      */
-    body: `My artistic journey started with mural painting. I spent many years working on murals, learning how to work with large-scale spaces, color, and different traditional painting techniques. Working directly on walls taught me a lot about how images interact with their surroundings, and it became an important foundation for the way I see and make art today.
+    body: `I'm a visual development artist and art educator. I design worlds, characters and stories for animation, and I teach. I'm finishing my MFA in Animation at the University of Texas at Dallas, where I teach my own section of Design I.
 
-Over time, I started exploring other media and visual approaches. I studied Graphic Design for my bachelor's degree and later earned my Master's degree in Illustration from the University of Art in Tehran. That experience changed the way I thought about images. Illustration became more than just making pictures. It became a way for me to explore ideas, tell stories, and build visual worlds.
+Art has been my path since high school, when I went to an art school to study graphic design. I went on to earn a bachelor's in graphic design, a master's in illustration at the University of Art in Tehran, and now an MFA in animation. Along the way I painted murals for many years and worked on animated series as a concept artist, background artist, color artist and storyboard artist, most recently as a visual development intern with Empyrean Entertainment, a Los Angeles studio.
 
-As I worked on different projects, I also became increasingly interested in art history and visual culture. I started asking questions about where images come from, how they have changed over time, and what memories and stories they carry. This curiosity gradually became an important part of my practice: exploring the relationship between historical visual traditions and contemporary storytelling.
+I've been teaching art since 2019, in Iran and now in the US: animation, drawing, illustration, graphic design and digital painting, for students from teenagers to adults. At UT Dallas I teach Design I. I often record step-by-step videos students can watch at home, and I use critiques to help them build confidence.
 
-I am especially drawn to mythology, folklore, literature, and the cultural memory of Iran. I see these traditions not simply as things from the past, but as living sources that can still inspire new ways of seeing and telling stories.
-
-This interest has also shaped my work on animation projects, particularly in Visual Development, Concept Art, environment design, and storyboarding. I enjoy finding connections between historical imagery and contemporary visual storytelling, and exploring how old stories and visual languages can take on new forms.
-
-For me, art has never been a straight or predetermined path. It is an ongoing process of learning, experimenting, discovering, and looking at things again from a different perspective.`,
+Much of my work starts with research into Iranian visual culture: old manuscripts, coffeehouse painting, carpets and folk tales. I look at where these images come from and use what I find to build new stories, in 2D, in stop motion, and lately in VR and AR.`,
   },
 
   contact: {
