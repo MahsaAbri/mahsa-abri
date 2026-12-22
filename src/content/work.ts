@@ -105,6 +105,8 @@ const CAPTIONS: Record<string, string[]> = {
  * formatting as a blog post — see `posts.ts`.
  */
 const BODY: Record<string, string> = {
+  "nini-mina": `Nini Mina is an animated series for children, currently in production. It follows a little girl through everyday adventures, and each episode leaves young viewers with something to learn. I work on the series as part of the team, as a concept artist and storyboard artist, helping shape the look of her world and planning how each story plays out on screen.`,
+
   sketches: `Throughout my drawing and painting classes, I guided students through a range of techniques, walking them step by step through the creative process. I documented much of this through photos and videos and occasionally put together short instructional clips to explain concepts further, help students work through specific challenges, or demonstrate techniques in more depth. My teaching covered a range of mediums: oil painting, soft pastel, charcoal, colored pencil, and watercolor.
 
 This video captures a glimpse of that teaching experience.`,
