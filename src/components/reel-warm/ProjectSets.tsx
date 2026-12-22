@@ -98,7 +98,11 @@ export function ProjectSets({ sets, open }: { sets: WorkSet[]; open: (index: num
                 </h2>
               )}
               {set.text && (
-                <p className={`${set.title ? "mt-5" : ""} text-[18px] leading-relaxed text-[#3d372c]`}>{set.text}</p>
+                <div className={`${set.title ? "mt-5" : ""} space-y-4 text-[18px] leading-relaxed text-[#3d372c]`}>
+                  {set.text.split(/\n\s*\n/).map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
               )}
             </div>
           )}

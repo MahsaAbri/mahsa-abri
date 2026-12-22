@@ -141,8 +141,20 @@ type SetConfig = {
 const SETS: Record<string, SetConfig[]> = {
   "stop-motion": [
     {
-      text: `A stop-motion project I am making from start to finish on my own: character design, storyboard, puppet, costume and set. The short scene I planned for her is inspired by an old Iranian studio photograph. The project is still in progress.`,
+      title: "Royal Court Photographer",
+      text: `This stop-motion film began with an old photograph.
+
+In nineteenth-century Iran, photography was new at the Qajar court, and Naser al-Din Shah loved it. He took photos himself, often of the women of the royal household. One of those photos shows a woman standing by a balustrade in a dark headscarf and a short, full skirt. She is usually identified as Princess Esmat al-Dowleh, his daughter. The photo is often said to have been taken by the Shah himself, though some sources credit her husband.
+
+I kept wondering what happened before that photo was taken. So I built a character inspired by her and by the look of that period: the round face, the joined eyebrows, the headscarf and the full skirt. In my version of the story, a court photographer stands behind the camera. A servant tells her he is waiting. She gets ready, checks herself in the mirror and then tries to follow his directions. Turn a little. Look at the camera. Smile. The shutter clicks, and the film ends on the real photograph.
+
+I made every part of this project myself, from the character design and storyboard to the puppet, costume, set and animation. It is still in progress.`,
       chapters: [
+        {
+          heading: "The Film",
+          rows: [2],
+          captions: ["The film, still in progress", "The original photograph, Qajar court, nineteenth century"],
+        },
         {
           heading: "Character Design",
           text: "Front and side views, drawn as the reference for the build, and the finished puppet.",
