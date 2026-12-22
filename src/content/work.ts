@@ -141,7 +141,7 @@ type SetConfig = {
 const SETS: Record<string, SetConfig[]> = {
   "stop-motion": [
     {
-      text: `I designed this character and built her as a stop-motion puppet, from the first drawings to the costume. The short scene I planned for her is inspired by an old Iranian studio photograph.`,
+      text: `I designed this character and built her as a stop-motion puppet, from the first drawings to the costume and the set she stands in. The short scene I planned for her is inspired by an old Iranian studio photograph.`,
       chapters: [
         {
           heading: "Character Design",
@@ -167,6 +167,17 @@ const SETS: Record<string, SetConfig[]> = {
             "Covered body and cast head",
             "Fitting the costume",
             "Costume pieces cut in satin",
+          ],
+        },
+        {
+          heading: "Set Design",
+          text: "The room she lives in: painted walls with stained-glass doors, built as a miniature set with carpets and furniture.",
+          rows: [2, 2],
+          captions: [
+            "Wall design with stained-glass doors",
+            "Wall design with painted panels",
+            "The walls and carpets put together as a set",
+            "The puppet in the finished set",
           ],
         },
       ],
