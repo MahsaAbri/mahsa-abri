@@ -184,7 +184,7 @@ I made every part of this project myself, from the character design and storyboa
         {
           heading: "Set Design",
           text: "The room she lives in: painted walls with stained-glass doors, built as a miniature set with carpets and furniture.",
-          rows: [2, 2],
+          rows: [4],
           captions: [
             "Wall design with stained-glass doors",
             "Wall design with painted panels",
