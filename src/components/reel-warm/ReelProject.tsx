@@ -6,6 +6,7 @@ import { motion } from "motion/react";
 import { Media } from "@/components/Media";
 import { useLightbox } from "@/components/Lightbox";
 import { Prose } from "@/components/Prose";
+import { ProjectSets } from "@/components/reel-warm/ProjectSets";
 import type { Media as MediaType, Work } from "@/content/types";
 import { mediaInfo } from "@/lib/media";
 
@@ -29,7 +30,9 @@ export function ReelWarmProject({ project, next }: { project: Work; next: Work }
   const heroMedia = heroVideo ?? project.poster;
   const gridImages = heroVideo ? project.images.slice(1) : project.images;
 
-  const { open, lightbox } = useLightbox(gridImages);
+  // A project set up in groups (see SETS in work.ts) shows them in place of the grid.
+  const setImages = project.sets?.flatMap((set) => set.chapters.flatMap((c) => c.rows.flat()));
+  const { open, lightbox } = useLightbox(setImages ?? gridImages);
 
   return (
     <>
@@ -72,6 +75,9 @@ export function ReelWarmProject({ project, next }: { project: Work; next: Work }
       )}
 
       {/* The work */}
+      {project.sets ? (
+        <ProjectSets sets={project.sets} open={open} />
+      ) : (
       <div className="columns-1 gap-5 px-5 py-16 sm:px-8 md:columns-2 lg:columns-3 lg:gap-7 lg:px-10 lg:py-24">
         {gridImages.map((media, index) => (
           <motion.figure
@@ -101,6 +107,7 @@ export function ReelWarmProject({ project, next }: { project: Work; next: Work }
           </motion.figure>
         ))}
       </div>
+      )}
 
       {/* Next */}
       <div className="border-t border-[#2a251f]/12 px-5 py-16 sm:px-8 lg:px-10 lg:py-20">

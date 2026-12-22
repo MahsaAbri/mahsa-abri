@@ -30,7 +30,21 @@ export type Work = {
   images: Media[];
   /** Optional longer writeup, shown on the project page. Same formatting as `posts.ts`. */
   body?: string;
+  /**
+   * Optional: shows the pictures as tidy, labelled groups instead of the usual
+   * grid. Set up in `work.ts` (see SETS there).
+   */
+  sets?: WorkSet[];
 };
+
+/** A picture with an optional short label shown under it. */
+export type Figure = Media & { caption?: string };
+
+/** One labelled group of pictures, e.g. "Storyboard". Each row is shown at one height. */
+export type Chapter = { heading: string; text?: string; rows: Figure[][] };
+
+/** One piece of work inside a project, made of chapters. */
+export type WorkSet = { title?: string; text?: string; chapters: Chapter[] };
 
 export type Post = {
   /** The URL: `"painting-fog"` becomes `/blog/painting-fog`. */

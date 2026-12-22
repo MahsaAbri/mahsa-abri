@@ -1,5 +1,5 @@
 import generated from "./work.generated.json";
-import type { Media, Work } from "./types";
+import type { Figure, Media, Work, WorkSet } from "./types";
 
 /**
  * ─────────────────────────────────────────────────────────────────────────────
@@ -122,6 +122,82 @@ The designs are not intended to represent one specific historical period or regi
 Through this project, I became increasingly interested in how traditional cultural elements can continue to exist within contemporary visual culture. More broadly, it reflects my interest in folklore, art history, literature, and visual culture from different parts of the world, and in finding contemporary ways to reinterpret and preserve them while retaining their cultural meaning and emotional depth.`,
 };
 
+/**
+ * Tidy, labelled groups for a project's pictures, instead of the usual grid.
+ *
+ * Pictures are taken in filename order. `rows` says how many go on each row —
+ * [3] is one row of three, [4, 4] is two rows of four. Everything on a row is
+ * shown at the same height. `captions` are short labels, one per picture.
+ *
+ * To add another piece of work to a project, add its pictures to the folder
+ * (numbered after the last one) and add another { … } block to its list here.
+ */
+type SetConfig = {
+  title?: string;
+  text?: string;
+  chapters: { heading: string; text?: string; rows: number[]; captions?: string[] }[];
+};
+
+const SETS: Record<string, SetConfig[]> = {
+  "stop-motion": [
+    {
+      text: `I designed this character and built her as a stop-motion puppet, from the first drawings to the costume. The short scene I planned for her is inspired by an old Iranian studio photograph.`,
+      chapters: [
+        {
+          heading: "Character Design",
+          text: "Front and side views, drawn as the reference for the build, and the finished puppet.",
+          rows: [3],
+          captions: ["Front view", "The finished puppet", "Side view"],
+        },
+        {
+          heading: "Storyboard",
+          text: "She gets ready, checks herself in the mirror and poses for a photographer. The shutter clicks, and the last shot is the real photograph.",
+          rows: [2],
+        },
+        {
+          heading: "Building the Puppet",
+          text: "Wire armature, sculpted head, foam body and a sewn costume.",
+          rows: [4, 4],
+          captions: [
+            "Blocking out the head in clay",
+            "Refining the face, with the armature behind",
+            "The armature with its hands",
+            "Building up the body in foam",
+            "Foam body and head next to the design",
+            "Covered body and cast head",
+            "Fitting the costume",
+            "Costume pieces cut in satin",
+          ],
+        },
+      ],
+    },
+  ],
+};
+
+/** Hands out a project's pictures, in order, to the groups set up in SETS. */
+function buildSets(config: SetConfig[], images: Media[]): WorkSet[] {
+  let next = 0;
+  return config.map((set) => ({
+    title: set.title,
+    text: set.text,
+    chapters: set.chapters.map((chapter) => {
+      let c = 0;
+      return {
+        heading: chapter.heading,
+        text: chapter.text,
+        rows: chapter.rows
+          .map((count) =>
+            images.slice(next, (next += count)).map((image): Figure => {
+              const caption = chapter.captions?.[c++];
+              return { ...image, alt: caption ?? `${chapter.heading}: ${image.alt}`, caption };
+            })
+          )
+          .filter((row) => row.length > 0),
+      };
+    }),
+  }));
+}
+
 // ── nothing below here needs editing ────────────────────────────────────────
 
 /** Turns a folder name into a title if one hasn't been set above. */
@@ -133,18 +209,21 @@ export const work: Work[] = generated
   .map((project): Work => {
     const title = titleFor(project.slug, project.folder);
     const captions = CAPTIONS[project.slug];
+    const images = project.images.map((image, i): Media => ({
+      src: image.src,
+      alt: captions?.[i] ?? `${title} (image ${i + 1})`,
+      kind: image.kind === "video" ? "video" : undefined,
+      poster: image.poster,
+    }));
+    const sets = SETS[project.slug];
     return {
       slug: project.slug,
       title,
       blurb: BLURBS[project.slug],
       body: BODY[project.slug],
       poster: { src: project.poster.src, alt: title },
-      images: project.images.map((image, i): Media => ({
-        src: image.src,
-        alt: captions?.[i] ?? `${title} (image ${i + 1})`,
-        kind: image.kind === "video" ? "video" : undefined,
-        poster: image.poster,
-      })),
+      images,
+      sets: sets ? buildSets(sets, images) : undefined,
     };
   })
   .sort((a, b) => {
