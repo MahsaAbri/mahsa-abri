@@ -262,7 +262,16 @@ function buildSets(config: SetConfig[], images: Media[]): WorkSet[] {
   }));
 }
 
+/**
+ * The showreel: which project's clip it is and where that clip sits in the
+ * folder (1 = the first file). It plays first on the landing page and is left
+ * out of that project's own page so it isn't shown twice.
+ */
+const REEL = { project: "animation", file: 1 };
+
 // ── nothing below here needs editing ────────────────────────────────────────
+
+let reelMedia: Media | undefined;
 
 /** Turns a folder name into a title if one hasn't been set above. */
 function titleFor(slug: string, folder: string) {
@@ -279,6 +288,9 @@ export const work: Work[] = generated
       kind: image.kind === "video" ? "video" : undefined,
       poster: image.poster,
     }));
+    if (project.slug === REEL.project && images[REEL.file - 1]?.kind === "video") {
+      [reelMedia] = images.splice(REEL.file - 1, 1);
+    }
     const sets = SETS[project.slug];
     return {
       slug: project.slug,
@@ -298,6 +310,9 @@ export const work: Work[] = generated
     if (bi === -1) return -1;
     return ai - bi;
   });
+
+/** The showreel clip, if there is one. */
+export const reel: Media | undefined = reelMedia;
 
 export function getWork(slug: string): Work | undefined {
   return work.find((project) => project.slug === slug);

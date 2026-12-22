@@ -8,6 +8,7 @@ import { useLightbox } from "@/components/Lightbox";
 import { Media } from "@/components/Media";
 import { site } from "@/content/site";
 import type { Media as MediaType, Work } from "@/content/types";
+import { reel } from "@/content/work";
 import { mediaInfo } from "@/lib/media";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 
@@ -27,10 +28,8 @@ import { useMediaQuery } from "@/lib/useMediaQuery";
 export function HorizontalGallery({ projects }: { projects: Work[] }) {
   const isWide = useMediaQuery("(min-width: 1024px)");
 
-  // The showreel is the first clip of the Animation project. It comes first on
-  // the landing page and opens full screen, with sound, when clicked.
-  const first = projects.find((p) => p.slug === "animation")?.images[0];
-  const reel = first?.kind === "video" ? first : undefined;
+  // The showreel (set in work.ts) comes first on the landing page and opens
+  // full screen, with sound, when clicked.
   const { open, lightbox } = useLightbox(reel ? [reel] : []);
   const openReel = () => open(0);
 
