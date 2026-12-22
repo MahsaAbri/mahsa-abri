@@ -47,6 +47,7 @@ const TITLES: Record<string, string> = {
   mural: "Murals",
   sketches: "Sketches & Teaching",
   animation: "Animation",
+  "stop-motion": "Stop Motion",
 };
 
 /**
@@ -69,6 +70,7 @@ const ORDER = [
   "nini-mina",
   "illustration",
   "animation",
+  "stop-motion",
   "sketches",
   "mural",
 ];
