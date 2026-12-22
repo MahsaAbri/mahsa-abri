@@ -205,6 +205,22 @@ const SETS: Record<string, SetConfig[]> = {
         },
       ],
     },
+    {
+      title: "Animation Studies",
+      text: `Short stop-motion exercises in timing, weight and acting, animated frame by frame with posable puppets and clay.`,
+      chapters: [
+        {
+          heading: "Weight and Timing",
+          rows: [3],
+          captions: ["Bucket swing", "Light jump", "Walk cycle"],
+        },
+        {
+          heading: "Acting",
+          rows: [3],
+          captions: ["Wave", "Two puppets, low energy", "Clay character"],
+        },
+      ],
+    },
   ],
 };
 
