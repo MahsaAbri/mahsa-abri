@@ -141,7 +141,7 @@ type SetConfig = {
 const SETS: Record<string, SetConfig[]> = {
   "stop-motion": [
     {
-      text: `I designed this character and built her as a stop-motion puppet, from the first drawings to the costume and the set she stands in. The short scene I planned for her is inspired by an old Iranian studio photograph.`,
+      text: `A stop-motion project I am making from start to finish on my own: character design, storyboard, puppet, costume and set. The short scene I planned for her is inspired by an old Iranian studio photograph. The project is still in progress.`,
       chapters: [
         {
           heading: "Character Design",
@@ -179,6 +179,29 @@ const SETS: Record<string, SetConfig[]> = {
             "The walls and carpets put together as a set",
             "The puppet in the finished set",
           ],
+        },
+      ],
+    },
+    {
+      title: "Mr. Bear",
+      text: `A bear character I designed and built for lip-sync animation. I drew him first, then designed a full set of mouth shapes for speech and made each one as a separate replacement piece, so his mouth can be changed frame by frame to match the dialogue. Every part, from the drawings to the animation, is my own work.`,
+      chapters: [
+        {
+          heading: "Character Design",
+          text: "Expressions and poses, then front and side views of the head, checked against an early clay sketch.",
+          rows: [3],
+          captions: ["Expressions and poses", "Head views with the first clay sketch", "Matching the clay to the drawing"],
+        },
+        {
+          heading: "Replacement Mouths",
+          text: "The mouth shapes were designed on paper first, then made, painted and kept together as a set.",
+          rows: [3],
+          captions: ["Mouth shapes for speech", "Painted mouths and the face", "The finished puppet with its mouths"],
+        },
+        {
+          heading: "Lip Sync",
+          rows: [2],
+          captions: ["Lip-sync test", "Final lip sync"],
         },
       ],
     },
