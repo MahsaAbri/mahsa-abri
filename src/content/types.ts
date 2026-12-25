@@ -15,6 +15,8 @@ export type Media = {
   kind?: "image" | "video";
   /** For videos: the still shown before it plays. Always include one. */
   poster?: string;
+  /** Optional short note shown under it in a project's grid. */
+  note?: string;
 };
 
 /** One project: the poster shown on the landing page, and the work inside it. */

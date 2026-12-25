@@ -78,7 +78,15 @@ export function ReelWarmProject({ project, next }: { project: Work; next: Work }
       {project.sets ? (
         <ProjectSets sets={project.sets} open={open} />
       ) : (
-      <div className="columns-1 gap-5 px-5 py-16 sm:px-8 md:columns-2 lg:columns-3 lg:gap-7 lg:px-10 lg:py-24">
+      <div
+        className={
+          // Animation's clips are all wide, so they sit in plain rows and read
+          // in order left to right; other projects use a masonry layout.
+          autoplayVideos
+            ? "grid grid-cols-1 items-start gap-x-5 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-7 lg:px-10 lg:py-24"
+            : "columns-1 gap-5 px-5 py-16 sm:px-8 md:columns-2 lg:columns-3 lg:gap-7 lg:px-10 lg:py-24"
+        }
+      >
         {gridImages.map((media, index) => (
           <motion.figure
             key={media.src}
@@ -104,6 +112,9 @@ export function ReelWarmProject({ project, next }: { project: Work; next: Work }
                 />
               </div>
             </button>
+            {media.note && (
+              <figcaption className="mt-3 text-[13px] leading-snug text-[#57503f]">{media.note}</figcaption>
+            )}
           </motion.figure>
         ))}
       </div>

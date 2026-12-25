@@ -87,6 +87,9 @@ const CAPTIONS: Record<string, string[]> = {
   animation: [
     "Start Here",
     "Solo Project 1",
+    "Solo Project 9",
+    "Group Project: BeanSquad",
+    "Group Project: Peanut",
     "Solo Project 2",
     "Solo Project 3",
     "Solo Project 4",
@@ -94,11 +97,8 @@ const CAPTIONS: Record<string, string[]> = {
     "Solo Project 6",
     "Solo Project 7",
     "Solo Project 8",
-    "Solo Project 9",
     "Solo Project 10",
     "Solo Project 11",
-    "Group Project: BeanSquad",
-    "Group Project: Peanut",
   ],
 };
 
@@ -286,6 +286,17 @@ function buildSets(config: SetConfig[], images: Media[]): WorkSet[] {
  */
 const REEL = { project: "animation", file: 1 };
 
+/**
+ * A short note shown under one picture or clip in a project's grid, keyed by
+ * project and then by file name.
+ */
+const NOTES: Record<string, Record<string, string>> = {
+  animation: {
+    "14.mp4":
+      "Peanut: a group film made with the Crow Museum of Asian Art at UT Dallas. I worked on concept art, texturing and lighting.",
+  },
+};
+
 // ── nothing below here needs editing ────────────────────────────────────────
 
 let reelMedia: Media | undefined;
@@ -299,11 +310,13 @@ export const work: Work[] = generated
   .map((project): Work => {
     const title = titleFor(project.slug, project.folder);
     const captions = CAPTIONS[project.slug];
+    const notes = NOTES[project.slug];
     const images = project.images.map((image, i): Media => ({
       src: image.src,
       alt: captions?.[i] ?? `${title} (image ${i + 1})`,
       kind: image.kind === "video" ? "video" : undefined,
       poster: image.poster,
+      note: notes?.[image.src.split("/").pop() ?? ""],
     }));
     if (project.slug === REEL.project && images[REEL.file - 1]?.kind === "video") {
       [reelMedia] = images.splice(REEL.file - 1, 1);
