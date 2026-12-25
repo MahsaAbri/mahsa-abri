@@ -87,9 +87,8 @@ const CAPTIONS: Record<string, string[]> = {
   animation: [
     "Start Here",
     "Solo Project 1",
-    "Solo Project 9",
-    "Group Project: BeanSquad",
     "Group Project: Peanut",
+    "Group Project: BeanSquad",
     "Solo Project 2",
     "Solo Project 3",
     "Solo Project 4",
@@ -99,6 +98,7 @@ const CAPTIONS: Record<string, string[]> = {
     "Solo Project 8",
     "Solo Project 10",
     "Solo Project 11",
+    "Solo Project 9",
   ],
 };
 
@@ -294,6 +294,9 @@ const NOTES: Record<string, Record<string, string>> = {
   animation: {
     "14.mp4":
       "Peanut: a group film made with the Crow Museum of Asian Art at UT Dallas. I worked on concept art, texturing and lighting.",
+    "13.mp4":
+      "BeanSquad: a short 3D animated film made with a team of fellow animators. I worked on the 2D animation and the compositing in After Effects.",
+    "10.mp4": "A biographical animated film. I worked on character design and backgrounds.",
   },
 };
 
