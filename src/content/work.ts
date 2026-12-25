@@ -295,7 +295,7 @@ const NOTES: Record<string, Record<string, string>> = {
     "14.mp4":
       "Peanut: a group film made with the Crow Museum of Asian Art at UT Dallas. I worked on concept art, texturing and lighting.",
     "13.mp4":
-      "BeanSquad: a short 3D animated film made with a team of fellow animators. I worked on the 2D animation and the compositing in After Effects.",
+      "BeanSquad: a short film that mixes 3D and 2D animation, made with a team of fellow animators. I worked on the 2D animation and the compositing in After Effects.",
     "10.mp4": "A biographical animated film. I worked on character design and backgrounds.",
     "03.mp4":
       "A small driving game I built in Maya, Unity and Visual Studio as my own example for Animation and Game Fundamentals, a UT Dallas course I worked on as a teaching assistant.",
