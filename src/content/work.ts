@@ -152,19 +152,8 @@ The look is inspired by Persian miniature painting. As the design grew, we moved
 I'm part of the team as a concept artist and storyboard artist. Here are some of my early studies for the project.`,
       chapters: [
         {
-          heading: "Visual Development",
-          rows: [1, 1],
-          captions: ["From line to color: the sower on a Tehran rooftop", "Early layouts for the garden scene"],
-        },
-        {
-          heading: "Early Sketches",
-          rows: [2, 1],
-          captions: ["The sower on rocky ground", "Seeds on the path", "Moving the story to Tehran's rooftops"],
-        },
-        {
-          heading: "Storyboard",
-          rows: [1],
-          captions: ["Story beats: the path, rocky ground, thorns and good soil"],
+          heading: "Early Studies",
+          rows: [1, 1, 3, 1],
         },
       ],
     },
