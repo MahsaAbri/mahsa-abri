@@ -297,6 +297,8 @@ const NOTES: Record<string, Record<string, string>> = {
     "13.mp4":
       "BeanSquad: a short 3D animated film made with a team of fellow animators. I worked on the 2D animation and the compositing in After Effects.",
     "10.mp4": "A biographical animated film. I worked on character design and backgrounds.",
+    "03.mp4":
+      "A small driving game I built myself in Unity, with models made in Maya and gameplay coded in C#. I made it while working as a teaching assistant for Animation and Game Fundamentals at UT Dallas.",
   },
 };
 
