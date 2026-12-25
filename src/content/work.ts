@@ -48,6 +48,7 @@ const TITLES: Record<string, string> = {
   sketches: "Sketches & Teaching",
   animation: "Animation",
   "stop-motion": "Stop Motion",
+  "parable-of-the-seeds": "Parable of the Seeds",
 };
 
 /**
@@ -68,6 +69,7 @@ const ORDER = [
   "concept-art",
   "the-parrot-and-the-merchant",
   "nini-mina",
+  "parable-of-the-seeds",
   "illustration",
   "animation",
   "stop-motion",
@@ -141,6 +143,32 @@ type SetConfig = {
 };
 
 const SETS: Record<string, SetConfig[]> = {
+  "parable-of-the-seeds": [
+    {
+      text: `A 2D animated short, still in progress. The project was conceived and is led by Tod Polson. It retells the Parable of the Sower from the Bible: a farmer scatters seeds, and only the ones that land on good soil grow and bear fruit. Seeds on the path are eaten by birds, seeds on rocky ground dry up in the sun, and seeds among thorns are choked.
+
+The look is inspired by Persian miniature painting. As the design grew, we moved the sower from a classical garden to the rooftops of today's Tehran, where old and new buildings stand side by side. As in a miniature painting, one frame can hold several moments of the story at once.
+
+I'm part of the team as a concept artist and storyboard artist. Here are some of my early studies for the project.`,
+      chapters: [
+        {
+          heading: "Visual Development",
+          rows: [1, 1],
+          captions: ["From line to color: the sower on a Tehran rooftop", "Early layouts for the garden scene"],
+        },
+        {
+          heading: "Early Sketches",
+          rows: [2, 1],
+          captions: ["The sower on rocky ground", "Seeds on the path", "Moving the story to Tehran's rooftops"],
+        },
+        {
+          heading: "Storyboard",
+          rows: [1],
+          captions: ["Story beats: the path, rocky ground, thorns and good soil"],
+        },
+      ],
+    },
+  ],
   "stop-motion": [
     {
       title: "Royal Court Photographer",
