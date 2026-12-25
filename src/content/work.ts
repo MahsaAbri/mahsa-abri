@@ -145,9 +145,9 @@ type SetConfig = {
 const SETS: Record<string, SetConfig[]> = {
   "parable-of-the-seeds": [
     {
-      text: `A 2D animated short, still in progress. The project was conceived and is led by Tod Polson. It retells the Parable of the Sower from the Bible: a farmer scatters seeds, and only the ones that land on good soil grow and bear fruit. Seeds on the path are eaten by birds, seeds on rocky ground dry up in the sun, and seeds among thorns are choked.
+      text: `A 2D animated short, in progress since December 2025. The project was conceived and is led by Tod Polson. It retells the Parable of the Sower from the Bible: a farmer scatters seeds, and only the ones that land on good soil grow and bear fruit. Seeds on the path are eaten by birds, seeds on rocky ground dry up in the sun, and seeds among thorns are choked.
 
-The look is inspired by Persian miniature painting. As the design grew, we moved the sower from a classical garden to the rooftops of today's Tehran, where old and new buildings stand side by side. As in a miniature painting, one frame can hold several moments of the story at once.
+The look grew out of research into Persian miniature painting. We studied its major schools, from Shiraz and Herat to Tabriz and Isfahan, and especially the work of Sultan Mohammad, one of the leading painters of the Safavid court. From these paintings we took the patterned, layered space and the way a single frame can show several moments of a story at once. To bring the story closer to today's audience, we then moved the sower from a classical garden to the rooftops of present-day Tehran, where old and new buildings stand side by side, and collected images of real rooftops as reference.
 
 I'm part of the team as a concept artist and storyboard artist. Here are some of my early studies for the project.`,
       chapters: [
