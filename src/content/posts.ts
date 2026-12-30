@@ -52,6 +52,8 @@ As part of my MFA thesis, I am building a 3D coffeehouse. I based my sketches fo
 ![Prop studies for the naqqal's lectern, an oil lamp, and a backgammon board, with reference images](/media/coffeehouse/04.jpg)
 ![Prop studies for a water pipe and the coffeehouse fountain, with reference images](/media/coffeehouse/05.jpg)
 
+![Color studies for the naqqal's lectern and the oil lamp](/media/coffeehouse/05b.jpg)
+
 ![3D models of objects in the coffeehouse](/media/coffeehouse/06.jpg)
 
 ![Textures for the walls, ceiling, and floor of the coffeehouse](/media/coffeehouse/07.jpg)
