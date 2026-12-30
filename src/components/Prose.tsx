@@ -1,6 +1,8 @@
 import { Fragment, type ReactNode } from "react";
 
 import { Media } from "@/components/Media";
+import { ProseGallery, Zoomable } from "@/components/ProseZoom";
+import type { Media as MediaType } from "@/content/types";
 import { mediaInfo, posterFor } from "@/lib/media";
 
 /**
@@ -10,12 +12,39 @@ import { mediaInfo, posterFor } from "@/lib/media";
  * break, and nothing unexpected can end up on the page.
  */
 export function Prose({ text, className = "" }: { text: string; className?: string }) {
-  return <div className={`prose ${className}`}>{renderBlocks(text)}</div>;
+  // Every still picture in the text, in order, so a click can open it full screen.
+  const pictures: MediaType[] = [];
+  for (const line of text.split("\n")) {
+    const match = line.trim().match(IMAGE_LINE);
+    if (match && !isVideoSrc(match[2]) && !pictures.some((p) => p.src === match[2])) {
+      pictures.push({ src: match[2], alt: match[1] });
+    }
+  }
+  const indexOf = (src: string) => pictures.findIndex((p) => p.src === src);
+
+  return (
+    <ProseGallery items={pictures}>
+      <div className={`prose ${className}`}>{renderBlocks(text, indexOf)}</div>
+    </ProseGallery>
+  );
 }
 
 const IMAGE_LINE = /^!\[([^\]]*)\]\(([^)]+)\)$/;
 
-function renderBlocks(text: string): ReactNode[] {
+const isVideoSrc = (src: string) => /\.(mp4|webm)$/i.test(src);
+
+/** Wraps a still picture so clicking it opens the full-screen viewer. */
+function zoom(node: ReactNode, src: string, alt: string, indexOf: (src: string) => number) {
+  const index = indexOf(src);
+  if (isVideoSrc(src) || index < 0) return node;
+  return (
+    <Zoomable index={index} label={alt}>
+      {node}
+    </Zoomable>
+  );
+}
+
+function renderBlocks(text: string, indexOf: (src: string) => number): ReactNode[] {
   const blocks = text.trim().split(/\n{2,}/);
 
   return blocks.map((raw, i) => {
@@ -37,13 +66,18 @@ function renderBlocks(text: string): ReactNode[] {
             const isVideo = /\.(mp4|webm)$/i.test(src);
             return (
               <figure key={j}>
-                <Media
-                  media={{ src, alt, poster: isVideo ? posterFor(src) : undefined }}
-                  sizes={`(max-width: 900px) ${Math.round(100 / lines.length)}vw, ${Math.round(820 / lines.length)}px`}
-                  fit="cover"
-                  autoPlay={isVideo}
-                  controls={isVideo}
-                />
+                {zoom(
+                  <Media
+                    media={{ src, alt, poster: isVideo ? posterFor(src) : undefined }}
+                    sizes={`(max-width: 900px) ${Math.round(100 / lines.length)}vw, ${Math.round(820 / lines.length)}px`}
+                    fit="cover"
+                    autoPlay={isVideo}
+                    controls={isVideo}
+                  />,
+                  src,
+                  alt,
+                  indexOf
+                )}
                 {alt && <figcaption>{alt}</figcaption>}
               </figure>
             );
@@ -61,13 +95,18 @@ function renderBlocks(text: string): ReactNode[] {
       const tall = aspect < 1 ? { maxWidth: `min(100%, calc(80vh * ${aspect}))`, marginInline: "auto" } : undefined;
       return (
         <figure key={key} style={tall}>
-          <Media
-            media={{ src, alt: image[1], poster: isVideo ? posterFor(src) : undefined }}
-            sizes="(max-width: 900px) 100vw, 820px"
-            fit="cover"
-            autoPlay={isVideo}
-            controls={isVideo}
-          />
+          {zoom(
+            <Media
+              media={{ src, alt: image[1], poster: isVideo ? posterFor(src) : undefined }}
+              sizes="(max-width: 900px) 100vw, 820px"
+              fit="cover"
+              autoPlay={isVideo}
+              controls={isVideo}
+            />,
+            src,
+            image[1],
+            indexOf
+          )}
           {image[1] && <figcaption>{image[1]}</figcaption>}
         </figure>
       );
